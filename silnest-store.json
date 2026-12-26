@@ -1,0 +1,13 @@
+{
+  "version": "1.5",
+  "released": "2026-09-08",
+  "updated": "2026-12-21",
+  "minimumOs": "15.0",
+  "price": 0.0,
+  "releaseNotes": {
+    "version": "1.5",
+    "date": "2026-12-21",
+    "at": "2026-12-21T05:41:31Z",
+    "text": "SilNest 1.5: lyrics and translation\n• Romanization under Japanese and Korean lyrics (optional pinyin for Chinese) and translation with Apple's built-in translation; romanization highlights word by word\n• Keep your lyrics and let AI align the timing only\n• Import .lrc and .txt lyrics files, several at once, matched to songs by file name\n• Open songs and .lrc lyrics from chat apps, browsers or AirDrop directly in SilNest\n• The lyrics editor shows where the lyrics came from\n• Word-by-word highlighting, interlude markers and duet layout\n• A new player page, play queue, full-screen lyrics and sleep timer; with Shuffle on, Up Next lists your whole library in shuffled order\n• Deleting songs now happens in Delete Mode in the library, so nothing is deleted by accident\n• Use your own photos as song or album covers; the originals are kept in the SilNest folder, where you can also replace them in the Files app\n• The AI lyrics model now downloads on first use, with better accuracy for Japanese songs\n• Recognition Self-Test: check recognition accuracy on your own songs, on device\n• English and Traditional Chinese interface; phones in other languages now show English"
+  }
+}
